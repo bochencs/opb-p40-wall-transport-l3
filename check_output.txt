@@ -1,0 +1,9 @@
+[    0.3s] pe1e6: Lx = 0.0776422001302241, M = 108, K = 256, scale = 1.220863e+02
+[    6.4s]   FV grid m=576 x n=1024 (589248 unknowns): Nu_fd = 364.320798, residuals 1.2e-12 1.2e-12, 6.1s
+[    7.2s]   certificate: J = 364.293187 with trial scale alpha = 0.999912 (unscaled J = 364.293184: 2<v xi> = 726.6502, <|grad xi|^2> = 103.2333, residual 260.1236), float margin 1.12e-03; quadrature 792 x 1286; 6.8s
+[    7.2s] pe1e6: certified Nu >= 364.2921 -> part score 33.6719 (L3)
+[    7.2s] pe1e7: Lx = 0.038811831991457914, M = 112, K = 508, scale = 3.050905e+02
+[   37.1s]   FV grid m=832 x n=2048 (1703104 unknowns): Nu_fd = 1368.339097, residuals 2.7e-12 2.8e-12, 29.9s
+[   41.4s]   certificate: J = 1368.299449 with trial scale alpha = 0.999964 (unscaled J = 1368.299448: 2<v xi> = 2734.6979, <|grad xi|^2> = 399.6247, residual 967.7738), float margin 4.95e-03; quadrature 1056 x 2562; 34.2s
+[   41.4s] pe1e7: certified Nu >= 1368.2945 -> part score 30.0000 (L2)
+{"valid": true, "level": "A", "milestone": "L3", "score": 31.4687, "records_version": "bebcde41bd9b", "message": "pe1e6: Nu_cert=364.2921 (FV estimate 364.3208), score 33.6718, L3; pe1e7: Nu_cert=1368.2945 (FV estimate 1368.3391), score 30.0, L2; using built-in records (records file not present)", "parts": {"pe1e6": {"present": true, "Lx": 0.0776422001302241, "M": 108, "K": 256, "nu_certified": 364.2920653246003, "certificate_error": null, "nu_fd_estimate": 364.3207977277147, "float_margin": 0.0011217726628605608, "grid": [576, 1024], "score": 33.6718, "milestone": "L3"}, "pe1e7": {"present": true, "Lx": 0.038811831991457914, "M": 112, "K": 508, "nu_certified": 1368.2945031360202, "certificate_error": null, "nu_fd_estimate": 1368.3390973339992, "float_margin": 0.004946275884590657, "grid": [832, 2048], "score": 30.0, "milestone": "L2"}}}
